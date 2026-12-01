@@ -1,4 +1,9 @@
+
 # Translation Management
+
+🚀 **[Live Demo — View Project](https://farinazsoleimani.github.io/Translation-Management/)**
+
+A React + TypeScript translation management application.
 
 A responsive translation management application built with React, TypeScript, and Vite.
 
